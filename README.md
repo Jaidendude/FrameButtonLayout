@@ -43,3 +43,9 @@ dotnet test/bin/Release/net11.0/LayoutTest.dll src/bin/Release/net11.0/FrameButt
 ```
 
 The check runs outside the game, so errors from the mod loader are expected in its output. Look for `ALL PASSED` at the end.
+
+## Licence
+
+Copyright (C) 2026 Jaidendude
+
+Released under the [GNU General Public License v3.0](LICENSE). You can use, change and share this mod, but if you share your own version, its source code must be available under the same licence. It comes with no warranty. The source is at https://github.com/Jaidendude/FrameButtonLayout.
