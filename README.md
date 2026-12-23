@@ -11,7 +11,7 @@ A [ResoniteModLoader](https://github.com/resonite-modding-group/ResoniteModLoade
 | Dash | Y | D-pad up | Menu / View (still works) |
 | Context menu | X | D-pad right | Unchanged |
 
-This does not fully remap controls, Protoflux nodes will still see original bindings.
+This does not fully remap controls, Protoflux nodes will still see original bindings. However I tested this on my personal steam frame setup and had no issues.
 
 ## Installing
 
