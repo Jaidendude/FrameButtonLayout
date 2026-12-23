@@ -11,9 +11,7 @@ A [ResoniteModLoader](https://github.com/resonite-modding-group/ResoniteModLoade
 | Dash | Y | D-pad up | Menu / View (still works) |
 | Context menu | X | D-pad right | Unchanged |
 
-Resonite normally puts jump and tool secondary on the same stick press, and blocks the jump while you hold a tool that uses secondary. With secondary on its own button, the stick press can always jump.
-
-Only the actions move. ProtoFlux that reads the Frame controller's buttons directly still sees the real ones. Nobody else in the session needs the mod.
+This does not fully remap controls, Protoflux nodes will still see original bindings.
 
 ## Installing
 
