@@ -32,6 +32,8 @@ Every action can be changed for each hand, including to the bumpers, for example
 
 Built for Resonite 2026.12.17.1160. Tested and working on a Steam Frame. Please open an issue if a button does the wrong thing.
 
+See the [changelog](CHANGELOG.md) for what changed in each version.
+
 ## Building
 
 Needs the .NET 11 SDK and Resonite with ResoniteModLoader installed. If Resonite isn't in Steam's default folder, set a `ResonitePath` environment variable first.
