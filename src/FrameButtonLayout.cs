@@ -13,7 +13,7 @@ public class FrameButtonLayout : ResoniteMod
 {
     public override string Name => "FrameButtonLayout";
     public override string Author => "Jaidendude";
-    public override string Version => "1.0.0";
+    public override string Version => "1.1.0";
     public override string Link => "https://github.com/Jaidendude/FrameButtonLayout";
 
     [AutoRegisterConfigKey]

@@ -23,7 +23,7 @@ Only the actions move. ProtoFlux that reads the Frame controller's buttons direc
 
 ## Settings
 
-Every action can be changed for each hand, including to the bumpers, for example with [ResoniteModSettings](https://github.com/badhaloninja/ResoniteModSettings). `GameDefault` leaves that action as Resonite has it.
+Every action can be changed for each hand, including to the bumpers, for example with [ResoniteModSettings](https://github.com/badhaloninja/ResoniteModSettings). There, each button is picked from a dropdown. `GameDefault` leaves that action as Resonite has it.
 
 - **Enabled**: off gives you Resonite's own layout.
 - **StickSecondary**: the stick press does tool secondary as well. While such a tool is held, it then can't jump.
