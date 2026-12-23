@@ -30,7 +30,7 @@ Every action can be changed for each hand, including to the bumpers, for example
 
 ## Status
 
-Built for Resonite 2026.12.17.1160. It loads without errors and the button bindings pass the included check. Testing in the headset is still under way, so please open an issue if a button does the wrong thing.
+Built for Resonite 2026.12.17.1160. Tested and working on a Steam Frame. Please open an issue if a button does the wrong thing.
 
 ## Building
 
