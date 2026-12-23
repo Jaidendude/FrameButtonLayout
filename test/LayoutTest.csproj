@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemDefinitionGroup><Reference><Private>false</Private></Reference></ItemDefinitionGroup>
+  <ItemGroup>
+    <Reference Include="FrooxEngine" HintPath="$(ResonitePath)FrooxEngine.dll" />
+    <Reference Include="Elements.Core" HintPath="$(ResonitePath)Elements.Core.dll" />
+    <Reference Include="Elements.Data" HintPath="$(ResonitePath)Elements.Data.dll" />
+    <Reference Include="Renderite.Shared" HintPath="$(ResonitePath)Renderite.Shared.dll" />
+    <Reference Include="0Harmony" HintPath="$(ResonitePath)rml_libs\0Harmony.dll" />
+  </ItemGroup>
+</Project>
